@@ -1,0 +1,10 @@
+{
+  "applicationId": "com.lanmei.decisionwheel",
+  "versionCode": 17,
+  "versionName": "0.3.3",
+  "sizeBytes": 1963030,
+  "notes": "新增在线检查更新。",
+  "mandatory": false,
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.3/decision-wheel-v0.3.3-vc17-debug-20261119-211856.apk",
+  "sha256": "dce5d42bd1c111bebd7630b9c10068ca5ad582d7d2a306d626ca225e78ef5b1d"
+}
