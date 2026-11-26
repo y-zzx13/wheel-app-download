@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 19,
-  "versionName": "0.3.5",
-  "sizeBytes": 1732870,
-  "notes": "修复模板和编辑草稿保存冲突，改善历史记录写入失败后的恢复，以及转盘返回和结果海报的一致性。",
+  "versionCode": 21,
+  "versionName": "0.3.7",
+  "sizeBytes": 1733343,
+  "notes": "「唱片收藏」在唱片下方显示当前转盘名和选项数，可直接编辑。更新 12 套配色，黑胶唱片也可换色。修复转盘在其他标签页停下时漏震，以及旧编辑页覆盖新草稿的问题。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.5/decision-wheel-v0.3.5-vc19-debug-20261126-211837.apk",
-  "sha256": "f524ecba162dfc3ca3bc4a77284a310130cf42d63cdc584e2d75dceccfecaccf"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.7/decision-wheel-v0.3.7-vc21-debug-20261126-233011.apk",
+  "sha256": "5e6011ac1dbac9362d9ae9beb31a20ec2bd831e04d159a94503712db030d9bc1"
 }
