@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 21,
-  "versionName": "0.3.7",
-  "sizeBytes": 1733343,
-  "notes": "「唱片收藏」在唱片下方显示当前转盘名和选项数，可直接编辑。更新 12 套配色，黑胶唱片也可换色。修复转盘在其他标签页停下时漏震，以及旧编辑页覆盖新草稿的问题。",
+  "versionCode": 23,
+  "versionName": "0.3.9",
+  "sizeBytes": 1748703,
+  "notes": "「点炸弹」改为随机颜色的等大彩球，可自定义球总数和炸弹数，点中炸弹有特效。首页转盘放大，选项与概率下移，开奖卡填补中间留白。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.7/decision-wheel-v0.3.7-vc21-debug-20261126-233011.apk",
-  "sha256": "5e6011ac1dbac9362d9ae9beb31a20ec2bd831e04d159a94503712db030d9bc1"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.9/decision-wheel-v0.3.9-vc23-debug-20261128-195818.apk",
+  "sha256": "364638e6121635c6d165acb206ff8002a4e77f44a26219041ad79f5a5a24d556"
 }
