@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 32,
-  "versionName": "0.48",
-  "sizeBytes": 5508119,
-  "notes": "转盘逐格轻响，停稳时播放开奖音，抽中内容在结果卡上显示。班级点名预设增至45人，修复批量粘贴时的滚动。模板可先编辑再保存使用。激励视频支持全屏倒计时及断网、超时重试。",
+  "versionCode": 33,
+  "versionName": "0.49",
+  "sizeBytes": 5507730,
+  "notes": "修复开奖时结果卡弹出导致首页转盘和文字抖动的问题。\n转盘左右两侧现在也能上下滑动，盘面按手指绕圆心的角度跟手旋转。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.48/decision-wheel-v0.48-vc32-debug-20261129-200836.apk",
-  "sha256": "5e78ef6d70411f0a003320bc69c320dbc00a247ea2336aaba66739bacd153a5c"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.49/decision-wheel-v0.49-vc33-debug-20261129-211041.apk",
+  "sha256": "9c432460982d6cca1ca29adbda5295768cf6e4563fa036faf1405f4cc12632a5"
 }
