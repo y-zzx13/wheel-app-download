@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 23,
-  "versionName": "0.3.9",
-  "sizeBytes": 1748703,
-  "notes": "「点炸弹」改为随机颜色的等大彩球，可自定义球总数和炸弹数，点中炸弹有特效。首页转盘放大，选项与概率下移，开奖卡填补中间留白。",
+  "versionCode": 32,
+  "versionName": "0.48",
+  "sizeBytes": 5508119,
+  "notes": "转盘逐格轻响，停稳时播放开奖音，抽中内容在结果卡上显示。班级点名预设增至45人，修复批量粘贴时的滚动。模板可先编辑再保存使用。激励视频支持全屏倒计时及断网、超时重试。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.3.9/decision-wheel-v0.3.9-vc23-debug-20261128-195818.apk",
-  "sha256": "364638e6121635c6d165acb206ff8002a4e77f44a26219041ad79f5a5a24d556"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.48/decision-wheel-v0.48-vc32-debug-20261129-200836.apk",
+  "sha256": "5e78ef6d70411f0a003320bc69c320dbc00a247ea2336aaba66739bacd153a5c"
 }
