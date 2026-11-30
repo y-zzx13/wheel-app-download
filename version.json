@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 33,
-  "versionName": "0.49",
-  "sizeBytes": 5507730,
-  "notes": "修复开奖时结果卡弹出导致首页转盘和文字抖动的问题。\n转盘左右两侧现在也能上下滑动，盘面按手指绕圆心的角度跟手旋转。",
+  "versionCode": 35,
+  "versionName": "0.51",
+  "sizeBytes": 5508584,
+  "notes": "修复结果卡弹出时底层转盘和文字位移，支持从转盘两侧上下滑动。\n降低转盘运转时的原生内存增长，并修复历史异常恢复与拖动排序。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.49/decision-wheel-v0.49-vc33-debug-20261129-211041.apk",
-  "sha256": "9c432460982d6cca1ca29adbda5295768cf6e4563fa036faf1405f4cc12632a5"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.51/decision-wheel-v0.51-vc35-debug-20261130-085113.apk",
+  "sha256": "f2334727eaf03c6fa7d81a7afd861b2f8265e1ad54b88b5a2840759a0f698344"
 }
