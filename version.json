@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 35,
-  "versionName": "0.51",
-  "sizeBytes": 5508584,
-  "notes": "修复结果卡弹出时底层转盘和文字位移，支持从转盘两侧上下滑动。\n降低转盘运转时的原生内存增长，并修复历史异常恢复与拖动排序。",
+  "versionCode": 36,
+  "versionName": "0.52",
+  "sizeBytes": 5509454,
+  "notes": "「设置 → 问题反馈」可直接打开邮件草稿，自动填入反馈邮箱。支持添加截图和复制邮箱，离开后保留草稿。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.51/decision-wheel-v0.51-vc35-debug-20261130-085113.apk",
-  "sha256": "f2334727eaf03c6fa7d81a7afd861b2f8265e1ad54b88b5a2840759a0f698344"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.52/decision-wheel-v0.52-vc36-debug-20261130-095809.apk",
+  "sha256": "a4eb3e7ad9579ace9f44f1f778a6bd3ce0bc1595865af56c11034de3e3a9e956"
 }
