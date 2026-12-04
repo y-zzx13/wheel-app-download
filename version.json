@@ -5,6 +5,6 @@
   "sizeBytes": 21577670,
   "notes": "0.63（203）正式签名安装包。优化首屏初始化，完善激励广告超时重试和隐私说明。适用于 Android 7 及以上、支持运行 ARM 应用的设备。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.63/decision-wheel-v0.63-vc203-release-20261204-213851.apk",
+  "downloadUrl": "https://y-zzx13.github.io/wheel-app-download/apk/decision-wheel-v0.63-vc203-release-20261204-213851.apk?v=203",
   "sha256": "05c09f56562115f342c6beb3b8b9dadb9ea9a4d26d317c8f69a9b5862a7be114"
 }
