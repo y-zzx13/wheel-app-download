@@ -1,10 +1,10 @@
 {
   "applicationId": "com.lanmei.decisionwheel",
-  "versionCode": 36,
-  "versionName": "0.52",
-  "sizeBytes": 5509454,
-  "notes": "「设置 → 问题反馈」可直接打开邮件草稿，自动填入反馈邮箱。支持添加截图和复制邮箱，离开后保留草稿。",
+  "versionCode": 203,
+  "versionName": "0.63",
+  "sizeBytes": 21577670,
+  "notes": "0.63（203）正式签名安装包。优化首屏初始化，完善激励广告超时重试和隐私说明。适用于 Android 7 及以上、支持运行 ARM 应用的设备。",
   "mandatory": false,
-  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.52/decision-wheel-v0.52-vc36-debug-20261130-095809.apk",
-  "sha256": "a4eb3e7ad9579ace9f44f1f778a6bd3ce0bc1595865af56c11034de3e3a9e956"
+  "downloadUrl": "https://github.com/y-zzx13/wheel-app-download/releases/download/v0.63/decision-wheel-v0.63-vc203-release-20261204-213851.apk",
+  "sha256": "05c09f56562115f342c6beb3b8b9dadb9ea9a4d26d317c8f69a9b5862a7be114"
 }
